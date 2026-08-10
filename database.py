@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker,declarative_base
 
-SQLALCHEMY_DATABASE_URL = 'postgresql://postgres:admin@localhost/ExpenseTrackerDatabase'
+SQLALCHEMY_DATABASE_URL = 'postgresql://postgres.dqtesnnigaztzjpzbmjw:Admin2026Shuvo@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres'
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
